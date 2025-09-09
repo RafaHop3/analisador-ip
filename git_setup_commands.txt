@@ -1,0 +1,29 @@
+# Git Setup Commands for IP Analyzer Project
+# Run these commands in order after creating your GitHub repository
+
+# Step 1: Initialize Git repository (if not done already)
+git init
+
+# Step 2: Add all files to staging
+git add .
+
+# Step 3: Create initial commit
+git commit -m "Initial commit: IP Analyzer tool with quarantine system"
+
+# Step 4: Add remote origin (replace YOUR_USERNAME with your actual GitHub username)
+git remote add origin https://github.com/YOUR_USERNAME/analisador-ip.git
+
+# Step 5: Set main branch
+git branch -M main
+
+# Step 6: Push to GitHub
+git push -u origin main
+
+# Alternative: If you name your repository differently, use:
+# git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+
+# To check status at any time:
+git status
+
+# To see commit history:
+git log --oneline
